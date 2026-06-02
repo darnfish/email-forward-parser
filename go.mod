@@ -1,3 +1,3 @@
-module github.com/darnfish/email-forward-parser
+module github.com/reactive-apps-corp/email-forward-parser
 
 go 1.20
