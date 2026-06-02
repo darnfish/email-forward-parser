@@ -1,7 +1,7 @@
 package emailforwardparser
 
 import (
-	regexp "github.com/wasilibs/go-re2"
+	"regexp"
 )
 
 func _LoopRegexesReplace(regexes []*regexp.Regexp, str string) string {

@@ -1,10 +1,9 @@
 package emailforwardparser
 
 import (
+	"regexp"
 	"strings"
 	"unicode"
-
-	regexp "github.com/wasilibs/go-re2"
 )
 
 func trimString(s string) string {

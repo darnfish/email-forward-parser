@@ -4,10 +4,9 @@ import (
 	"fmt"
 	"log"
 	"os"
+	"regexp"
 	"strings"
 	"testing"
-
-	regexp "github.com/wasilibs/go-re2"
 )
 
 var _TestSubject = "Integer consequat non purus"

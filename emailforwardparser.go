@@ -1,9 +1,8 @@
 package emailforwardparser
 
 import (
+	"regexp"
 	"strings"
-
-	regexp "github.com/wasilibs/go-re2"
 )
 
 func _ParseSubject(subject string) string {
